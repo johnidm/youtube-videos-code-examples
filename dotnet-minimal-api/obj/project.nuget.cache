@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "d37LXt35gb4=",
+  "success": true,
+  "projectFilePath": "/Users/johnimarangon/Projects/youtube-videos-code-examples/dotnet-minimal-api/dotnet-minimal-api.csproj",
+  "expectedPackageFiles": [
+    "/Users/johnimarangon/.nuget/packages/microsoft.aspnetcore.openapi/10.0.14/microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
+    "/Users/johnimarangon/.nuget/packages/microsoft.openapi/2.12.2/microsoft.openapi.2.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}
