@@ -5,4 +5,5 @@ WORKDIR /app
 RUN pip install --no-cache-dir Flask
 
 COPY . /app
+
 CMD ["python", "-m", "http.server"]
