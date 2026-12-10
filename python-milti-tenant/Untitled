@@ -1,0 +1,4 @@
+uv init multitenancy --no-package --python 3.15
+cd multitenancy
+ 
+uv add fastapi uvicorn sqlalchemy httpx

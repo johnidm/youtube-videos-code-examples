@@ -1,0 +1,12 @@
+[project]
+name = "python-milti-tenant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi>=0.166.0",
+    "httpx>=0.29.0",
+    "sqlalchemy>=2.1.10",
+    "uvicorn>=0.56.0",
+]
