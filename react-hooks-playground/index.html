@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>React Hooks Playground</title>
+    <link rel="icon" href="data:," />
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 2rem; }
+      .loading { display: flex; align-items: center; gap: 0.75rem; color: #555; }
+      .spinner {
+        width: 24px; height: 24px; border-radius: 50%;
+        border: 3px solid #ddd; border-top-color: #61dafb;
+        animation: spin 0.8s linear infinite;
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+ 
+    <!-- 1. Tell the browser where "react" and "react-dom" come from -->
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://esm.sh/react@19.3.1",
+          "react/jsx-runtime": "https://esm.sh/react@19.3.1/jsx-runtime",
+          "react-dom": "https://esm.sh/react-dom@19.3.1",
+          "react-dom/client": "https://esm.sh/react-dom@19.3.1/client"
+        }
+      }
+    </script>
+ 
+    <!-- 2. Babel compiles the JSX in app.jsx right in the browser -->
+    <script src="https://unpkg.com/@babel/standalone@8.1.1/babel.min.js"></script>
+  </head>
+  <body>
+    <!-- 3. The loading screen: React replaces it on the first render -->
+    <div id="root">
+      <div class="loading">
+        <div class="spinner"></div>
+        <span>Loading React…</span>
+      </div>
+    </div>
+ 
+    <!-- 4. Your examples live in app.jsx -->
+    <script type="text/babel" data-type="module" data-presets="react" src="app.jsx"></script>
+  </body>
+</html>

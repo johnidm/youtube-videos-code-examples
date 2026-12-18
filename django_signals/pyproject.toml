@@ -1,0 +1,7 @@
+[project]
+name = "django-signals"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "django>=6.1.4",
+]
